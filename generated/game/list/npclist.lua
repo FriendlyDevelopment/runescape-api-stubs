@@ -49,12 +49,12 @@ function NPCList.ByParentConfigID(npcTypeID) end
 function NPCList.Filter(filterSet) end
 
 ---@class NPCListFilterSettings
----@field uid Int A valid entity UID. { uid = npcEntity.uid } See NPCList.ByUID()
----@field name String A name to match against NPCEntity.displayName . { name = "*lumbridge*" } See NPCList.ByName()
----@field coordGrid CoordGrid A coord to test entity distance from. If range is not provided, the default value of range will be 0 . { coordGrid = CoordGrid._0_50_50_32_32 } See NPCList.ByDistance()
----@field range Int Ignored if coordGrid key is not provided. { range = 4 } See NPCList.ByDistance()
----@field config NPCType The config to match against NPCEntity.config . { config = config.NPC.HANS } See NPCList.ByConfig()
----@field configID Int The config ID to match against NPCEntity.configID . { configID = id.NPC.HANS } See NPCList.ByConfigID()
----@field parentConfig NPCType The config to match against NPCEntity.parentConfig . { parentConfig = config.NPC.THIGUI_ROBIN_MULTI } See NPCList.ByParentConfig()
----@field parentConfigID Int The config ID to match against NPCEntity.parentConfigID . { parentConfigID = id.NPC.THIGUI_ROBIN_MULTI } See NPCList.ByParentConfigID()
----@field func fun(npcEntity: NPCEntity): Bool A predicate used to include matching NPC entities.
+---@field uid Int? A valid entity UID. { uid = npcEntity.uid } See NPCList.ByUID()
+---@field name String? A name to match against NPCEntity.displayName . { name = "*lumbridge*" } See NPCList.ByName()
+---@field coordGrid CoordGrid? A coord to test entity distance from. If range is not provided, the default value of range will be 0 . { coordGrid = CoordGrid._0_50_50_32_32 } See NPCList.ByDistance()
+---@field range Int? Ignored if coordGrid key is not provided. { range = 4 } See NPCList.ByDistance()
+---@field config NPCType? The config to match against NPCEntity.config . { config = config.NPC.HANS } See NPCList.ByConfig()
+---@field configID Int? The config ID to match against NPCEntity.configID . { configID = id.NPC.HANS } See NPCList.ByConfigID()
+---@field parentConfig NPCType? The config to match against NPCEntity.parentConfig . { parentConfig = config.NPC.THIGUI_ROBIN_MULTI } See NPCList.ByParentConfig()
+---@field parentConfigID Int? The config ID to match against NPCEntity.parentConfigID . { parentConfigID = id.NPC.THIGUI_ROBIN_MULTI } See NPCList.ByParentConfigID()
+---@field func (fun(npcEntity: NPCEntity): Bool)? A predicate used to include matching NPC entities.
